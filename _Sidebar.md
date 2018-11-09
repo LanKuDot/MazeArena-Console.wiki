@@ -3,3 +3,6 @@
   * [**Visual Studio 2017**](https://github.com/LanKuDot/MazeArena-Console/wiki/%E5%AE%89%E8%A3%9D%E5%B0%88%E6%A1%88#%E5%9C%A8-visual-studio-2017-%E5%AE%89%E8%A3%9D%E5%B0%88%E6%A1%88)
 * [**設定與使用**](https://github.com/LanKuDot/MazeArena-Console/wiki/%E8%A8%AD%E5%AE%9A%E8%88%87%E4%BD%BF%E7%94%A8)
 * [**開發自訂遊戲**](https://github.com/LanKuDot/MazeArena-Console/wiki/%E8%87%AA%E8%A8%82%E9%81%8A%E6%88%B2)
+  * [**遊戲模組架構**](https://github.com/LanKuDot/MazeArena-Console/wiki/%E8%87%AA%E8%A8%82%E9%81%8A%E6%88%B2#%E6%A8%A1%E7%B5%84%E6%9E%B6%E6%A7%8B)
+  * [**開發教學**](https://github.com/LanKuDot/MazeArena-Console/wiki/%E8%87%AA%E8%A8%82%E9%81%8A%E6%88%B2#%E9%96%8B%E7%99%BC%E6%95%99%E5%AD%B8)
+  * [**常用的遊戲功能**](https://github.com/LanKuDot/MazeArena-Console/wiki/%E8%87%AA%E8%A8%82%E9%81%8A%E6%88%B2#%E5%B8%B8%E7%94%A8%E7%9A%84%E5%8A%9F%E8%83%BD)
