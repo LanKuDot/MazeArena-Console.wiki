@@ -6,7 +6,7 @@ Maze Arena 是由迷宮與數台迷宮車組成的場景，迷宮車透過超音
 
 ## 程式架構
 
-![](https://i.imgur.com/eUmsQNB.png)
+![](https://i.imgur.com/poyzmDv.png)
 
 分為三個部分：
 * 辨識：從影像中辨別迷宮車所在的座標
