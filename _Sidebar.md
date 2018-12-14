@@ -1,6 +1,6 @@
 * [**首頁**](https://github.com/LanKuDot/MazeArena-Console/wiki)
 * [**建置專案**](https://github.com/LanKuDot/MazeArena-Console/wiki/%E5%BB%BA%E7%BD%AE%E5%B0%88%E6%A1%88)
-  * [**Visual Studio 2017**](https://github.com/LanKuDot/MazeArena-Console/wiki/%E5%AE%89%E8%A3%9D%E5%B0%88%E6%A1%88#%E5%9C%A8-visual-studio-2017-%E5%AE%89%E8%A3%9D%E5%B0%88%E6%A1%88)
+  * [**Visual Studio 2017**](https://github.com/LanKuDot/MazeArena-Console/wiki/%E5%BB%BA%E7%BD%AE%E5%B0%88%E6%A1%88#%E5%9C%A8-visual-studio-2017-%E5%BB%BA%E7%BD%AE%E5%B0%88%E6%A1%88)
   * [**Ubuntu**](https://github.com/LanKuDot/MazeArena-Console/wiki/%E5%BB%BA%E7%BD%AE%E5%B0%88%E6%A1%88#%E5%9C%A8-ubuntu-%E5%BB%BA%E7%BD%AE%E5%B0%88%E6%A1%88)
 * [**設定與使用**](https://github.com/LanKuDot/MazeArena-Console/wiki/%E8%A8%AD%E5%AE%9A%E8%88%87%E4%BD%BF%E7%94%A8)
 * [**遊戲指令**](https://github.com/LanKuDot/MazeArena-Console/wiki/%E9%81%8A%E6%88%B2%E6%8C%87%E4%BB%A4)
