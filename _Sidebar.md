@@ -9,3 +9,4 @@
   * [**開發教學**](https://github.com/LanKuDot/MazeArena-Console/wiki/%E8%87%AA%E8%A8%82%E9%81%8A%E6%88%B2#%E9%96%8B%E7%99%BC%E6%95%99%E5%AD%B8)
   * [**常用的遊戲功能**](https://github.com/LanKuDot/MazeArena-Console/wiki/%E8%87%AA%E8%A8%82%E9%81%8A%E6%88%B2#%E5%B8%B8%E7%94%A8%E7%9A%84%E5%8A%9F%E8%83%BD)
 * [**遊戲模組函式說明**](https://github.com/LanKuDot/MazeArena-Console/wiki/%E9%81%8A%E6%88%B2%E6%A8%A1%E7%B5%84%E5%87%BD%E5%BC%8F%E8%AA%AA%E6%98%8E)
+* [**問題回報**](https://github.com/LanKuDot/MazeArena-Console/wiki/%E5%95%8F%E9%A1%8C%E5%9B%9E%E5%A0%B1)
